@@ -1,0 +1,26 @@
+# Compiled files
+*.o
+*.out
+*.a
+*.dSYM/
+test_pm
+test_ipc
+test_integration
+test_config
+test_supervisor
+test_person2
+test_person2_emergency
+test_person2_final
+
+# Runtime output
+logs/
+core
+core.*
+
+# macOS and IDE
+.DS_Store
+.idea/
+
+# Temporary files
+*.tmp
+*.swp

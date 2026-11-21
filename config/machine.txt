@@ -1,0 +1,18 @@
+# Olive press simulation - user-defined values (key = value).
+# Per-stage values: six numbers in pipeline order
+#   RECEPTION CLEANING WASHING CRUSHING MALAXATION PRESSING
+
+total_batches  = 10           # batches Reception injects
+batch_size     = 100.0        # initial olive quantity per batch
+
+stage_time_min = 0.5 0.5 0.5 1.0 1.5 1.0     # seconds
+stage_time_max = 1.0 1.0 1.0 2.0 3.0 2.0     # seconds
+stage_timeout  = 5   5   5   8   10  8       # max active processing, whole seconds
+
+temp_warn      = 30.0         # sensor thresholds (warning < critical)
+temp_crit      = 40.0
+pressure_warn  = 4.0
+pressure_crit  = 6.0
+
+critical_limit = 3            # critical readings per section -> emergency
+use_openmp     = 0            # 0 = off, 1 = on
