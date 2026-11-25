@@ -1,0 +1,13 @@
+# Short deterministic test configuration; the demonstration uses machine.txt.
+total_batches      = 3
+batch_size         = 100.0
+container_capacity = 200.0    # one container replacement during the run
+stage_time_min = 0.10 0.10 0.10 0.10 0.10 0.10
+stage_time_max = 0.15 0.15 0.15 0.15 0.15 0.15
+stage_timeout  = 4 4 4 4 4 4
+temp_warn      = 30.0
+temp_crit      = 40.0
+pressure_warn  = 4.0
+pressure_crit  = 6.0
+critical_limit = 3
+use_openmp     = 1

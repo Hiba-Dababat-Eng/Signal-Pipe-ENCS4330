@@ -1,0 +1,29 @@
+# Build output (make clean)
+*.o
+olive_press
+olive_press_headless
+olive_press_fault_washing
+olive_press_fault_last_pressing
+test_pm
+test_ipc
+test_integration
+test_config
+test_supervisor
+test_member2
+test_stages
+test_quality_control
+test_viewer_opengl
+crushing_benchmark
+
+# Runtime output
+logs/
+core
+core.*
+
+# macOS and editors
+.DS_Store
+.idea/
+*.swp
+
+# Local debug symbol bundles
+*.dSYM/
