@@ -3,6 +3,7 @@
 ENCS4330 Project 1 is a Linux C simulation of an olive production line. Six concurrent stages process batches of olives while a Supervisor coordinates the run, Quality Control (QC) evaluates simulated sensor readings, and a separate viewer displays factory state. The project demonstrates process management with `fork()` and `waitpid()`, unnamed pipes, signals, and `poll()`. Crushing can also use OpenMP for its per-olive computation.
 
 ## Build and run
+A full guide on how to run the program starting from the zipped folder to running all tests and modes is in file RUN GUIDE in the main branch
 
 Use Linux, GNU Make, and GCC. The default build uses OpenMP and compiles with `-g -Wall -Wextra -Werror`. On Debian-based systems, `build-essential` supplies the headless build tools. The graphical build also uses `libx11-dev` and `libgl-dev`. Graphical tests use `xvfb` and `xauth`. Application tests use `timeout`, `ps`, and `pgrep`.
 
